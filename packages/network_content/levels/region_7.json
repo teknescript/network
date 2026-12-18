@@ -1,0 +1,3738 @@
+{
+  "region": 7,
+  "levels": [
+    {
+      "id": "c28-01",
+      "chapter": 28,
+      "number": 267,
+      "seed": 28001,
+      "config": {
+        "baseSpawnInterval": 0.40215687506369147,
+        "spawnIntervalDecay": 0.9,
+        "spawnJitter": 0.6,
+        "errorGrace": 267,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "hazardsFromWave": 3,
+        "startingCredits": 95
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "waves": 10
+      },
+      "bonus": {
+        "noCrashes": true
+      }
+    },
+    {
+      "id": "c28-02",
+      "chapter": 28,
+      "number": 268,
+      "seed": 28002,
+      "config": {
+        "baseSpawnInterval": 0.42500669751049214,
+        "spawnIntervalDecay": 0.9,
+        "gatewayWarmup": 4.0,
+        "errorGrace": 267,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "incidents": [
+          {
+            "kind": "ddos",
+            "wave": 2,
+            "warn": 8.0
+          },
+          {
+            "kind": "ddos",
+            "wave": 5,
+            "warn": 8.0
+          },
+          {
+            "kind": "ddos",
+            "wave": 8,
+            "warn": 8.0
+          }
+        ],
+        "hazardsFromWave": 3,
+        "startingCredits": 85
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "all": [
+          {
+            "waves": 10
+          },
+          {
+            "incident": true
+          }
+        ]
+      },
+      "bonus": {
+        "noCrashes": true
+      }
+    },
+    {
+      "id": "c28-03",
+      "chapter": 28,
+      "number": 269,
+      "seed": 28003,
+      "config": {
+        "baseSpawnInterval": 0.6293368405443825,
+        "spawnIntervalDecay": 0.9,
+        "spikeMultiplier": 3.5,
+        "spikeDuration": 8.0,
+        "spikeLeadTime": 10.0,
+        "boostMultiplier": 3.0,
+        "boostCooldown": 12.0,
+        "errorGrace": 267,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "hazardsFromWave": 3
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "waves": 10
+      },
+      "bonus": {
+        "maxNodes": 8
+      }
+    },
+    {
+      "id": "c28-04",
+      "chapter": 28,
+      "number": 270,
+      "seed": 28004,
+      "config": {
+        "baseSpawnInterval": 0.40215687506369147,
+        "spawnIntervalDecay": 0.9,
+        "errorGrace": 267,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "hazardsFromWave": 3,
+        "linkCapacity": 14,
+        "startingCredits": 95
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "waves": 10
+      },
+      "bonus": {
+        "noCrashes": true
+      }
+    },
+    {
+      "id": "c28-05",
+      "chapter": 28,
+      "number": 271,
+      "seed": 28005,
+      "config": {
+        "baseSpawnInterval": 0.42500669751049214,
+        "spawnIntervalDecay": 0.9,
+        "errorGrace": 267,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "incidents": [
+          {
+            "kind": "ddos",
+            "wave": 2,
+            "warn": 8.0
+          },
+          {
+            "kind": "ddos",
+            "wave": 5,
+            "warn": 8.0
+          },
+          {
+            "kind": "ddos",
+            "wave": 8,
+            "warn": 8.0
+          }
+        ],
+        "hazardsFromWave": 3,
+        "startingCredits": 85,
+        "upkeep": {
+          "edge": 5,
+          "loadBalancer": 5,
+          "service": 5,
+          "cache": 4,
+          "queue": 4,
+          "database": 6,
+          "replica": 5,
+          "firewall": 5,
+          "monitoring": 4
+        }
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "all": [
+          {
+            "waves": 10
+          },
+          {
+            "incident": true
+          }
+        ]
+      },
+      "bonus": {
+        "noCrashes": true
+      }
+    },
+    {
+      "id": "c28-06",
+      "chapter": 28,
+      "number": 272,
+      "seed": 28006,
+      "config": {
+        "baseSpawnInterval": 0.6293368405443825,
+        "spawnIntervalDecay": 0.9,
+        "spikeMultiplier": 3.5,
+        "spikeDuration": 8.0,
+        "spikeLeadTime": 10.0,
+        "packetSpeed": 130.0,
+        "timeoutBudget": 8.5,
+        "errorGrace": 267,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "hazardsFromWave": 3
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "waves": 10
+      },
+      "bonus": {
+        "maxNodes": 8
+      }
+    },
+    {
+      "id": "c28-07",
+      "chapter": 28,
+      "number": 273,
+      "seed": 28007,
+      "config": {
+        "baseSpawnInterval": 0.40215687506369147,
+        "spawnIntervalDecay": 0.9,
+        "overloadHealthDrain": 20.0,
+        "errorGrace": 267,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "hazardsFromWave": 3,
+        "startingCredits": 95
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "waves": 10
+      },
+      "bonus": {
+        "noCrashes": true
+      }
+    },
+    {
+      "id": "c28-08",
+      "chapter": 28,
+      "number": 274,
+      "seed": 28008,
+      "config": {
+        "baseSpawnInterval": 0.42500669751049214,
+        "spawnIntervalDecay": 0.9,
+        "packetSpeed": 120.0,
+        "errorGrace": 267,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "incidents": [
+          {
+            "kind": "ddos",
+            "wave": 2,
+            "warn": 8.0
+          },
+          {
+            "kind": "ddos",
+            "wave": 5,
+            "warn": 8.0
+          },
+          {
+            "kind": "ddos",
+            "wave": 8,
+            "warn": 8.0
+          }
+        ],
+        "hazardsFromWave": 3,
+        "startingCredits": 85
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "all": [
+          {
+            "waves": 10
+          },
+          {
+            "incident": true
+          }
+        ]
+      },
+      "bonus": {
+        "noCrashes": true
+      }
+    },
+    {
+      "id": "c28-09",
+      "chapter": 28,
+      "number": 275,
+      "seed": 28009,
+      "config": {
+        "baseSpawnInterval": 0.6293368405443825,
+        "spawnIntervalDecay": 0.9,
+        "spikeMultiplier": 3.5,
+        "spikeDuration": 8.0,
+        "spikeLeadTime": 10.0,
+        "slaBp": 9970,
+        "errorGrace": 166,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "hazardsFromWave": 3
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "waves": 10
+      },
+      "bonus": {
+        "maxNodes": 8
+      }
+    },
+    {
+      "id": "c28-10",
+      "chapter": 28,
+      "number": 276,
+      "seed": 28010,
+      "config": {
+        "baseSpawnInterval": 0.40215687506369147,
+        "spawnIntervalDecay": 0.9,
+        "crashCooldown": 12.0,
+        "rebootPerTap": 0.5,
+        "errorGrace": 267,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "hazardsFromWave": 3,
+        "startingCredits": 95
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "waves": 10
+      },
+      "bonus": {
+        "noCrashes": true
+      }
+    },
+    {
+      "id": "c28-11",
+      "chapter": 28,
+      "number": 277,
+      "seed": 28011,
+      "config": {
+        "baseSpawnInterval": 0.42500669751049214,
+        "spawnIntervalDecay": 0.9,
+        "healRate": 6.0,
+        "errorGrace": 267,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "incidents": [
+          {
+            "kind": "ddos",
+            "wave": 2,
+            "warn": 8.0
+          },
+          {
+            "kind": "ddos",
+            "wave": 5,
+            "warn": 8.0
+          },
+          {
+            "kind": "ddos",
+            "wave": 8,
+            "warn": 8.0
+          }
+        ],
+        "hazardsFromWave": 3,
+        "startingCredits": 85
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "all": [
+          {
+            "waves": 10
+          },
+          {
+            "incident": true
+          }
+        ]
+      },
+      "bonus": {
+        "noCrashes": true
+      }
+    },
+    {
+      "id": "c28-12",
+      "chapter": 28,
+      "number": 278,
+      "seed": 28012,
+      "config": {
+        "baseSpawnInterval": 0.6293368405443825,
+        "spawnIntervalDecay": 0.9,
+        "spawnJitter": 0.6,
+        "spikeMultiplier": 3.5,
+        "spikeDuration": 8.0,
+        "spikeLeadTime": 10.0,
+        "errorGrace": 267,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "hazardsFromWave": 3
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "waves": 10
+      },
+      "bonus": {
+        "maxNodes": 8
+      }
+    },
+    {
+      "id": "c29-01",
+      "chapter": 29,
+      "number": 279,
+      "seed": 29001,
+      "config": {
+        "baseSpawnInterval": 0.35619608934212676,
+        "spawnIntervalDecay": 0.9,
+        "healRate": 6.0,
+        "errorGrace": 267,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "incidents": [
+          {
+            "kind": "maintenance",
+            "wave": 3,
+            "warn": 12.0
+          },
+          {
+            "kind": "maintenance",
+            "wave": 6,
+            "warn": 12.0
+          }
+        ],
+        "hazardsFromWave": 3,
+        "startingCredits": 100
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "waves": 10
+      },
+      "bonus": {
+        "noCrashes": true
+      }
+    },
+    {
+      "id": "c29-02",
+      "chapter": 29,
+      "number": 280,
+      "seed": 29002,
+      "config": {
+        "baseSpawnInterval": 0.46696635914341106,
+        "spawnIntervalDecay": 0.9,
+        "spawnJitter": 0.6,
+        "maxRetries": 4,
+        "retryBackoff": 0.8,
+        "errorGrace": 267,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "hazardsFromWave": 3
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "waves": 10
+      },
+      "bonus": {
+        "noCrashes": true
+      }
+    },
+    {
+      "id": "c29-03",
+      "chapter": 29,
+      "number": 281,
+      "seed": 29003,
+      "config": {
+        "baseSpawnInterval": 0.35537264891965314,
+        "spawnIntervalDecay": 0.9,
+        "gatewayWarmup": 4.0,
+        "errorGrace": 267,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "hazardsFromWave": 3,
+        "writeShare": 0.05
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "waves": 10
+      },
+      "bonus": {
+        "maxNodes": 8
+      }
+    },
+    {
+      "id": "c29-04",
+      "chapter": 29,
+      "number": 282,
+      "seed": 29004,
+      "config": {
+        "baseSpawnInterval": 0.354962354758501,
+        "spawnIntervalDecay": 0.9,
+        "boostMultiplier": 3.0,
+        "boostCooldown": 12.0,
+        "errorGrace": 267,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "incidents": [
+          {
+            "kind": "maintenance",
+            "wave": 3,
+            "warn": 12.0
+          },
+          {
+            "kind": "maintenance",
+            "wave": 6,
+            "warn": 12.0
+          }
+        ],
+        "hazardsFromWave": 3,
+        "startingCredits": 100
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "waves": 10
+      },
+      "bonus": {
+        "noCrashes": true
+      }
+    },
+    {
+      "id": "c29-05",
+      "chapter": 29,
+      "number": 283,
+      "seed": 29005,
+      "config": {
+        "baseSpawnInterval": 0.46535082157194724,
+        "spawnIntervalDecay": 0.9,
+        "maxRetries": 4,
+        "retryBackoff": 0.8,
+        "errorGrace": 268,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "hazardsFromWave": 3,
+        "linkCapacity": 14
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "waves": 10
+      },
+      "bonus": {
+        "noCrashes": true
+      }
+    },
+    {
+      "id": "c29-06",
+      "chapter": 29,
+      "number": 284,
+      "seed": 29006,
+      "config": {
+        "baseSpawnInterval": 0.35414460210988863,
+        "spawnIntervalDecay": 0.9,
+        "errorGrace": 268,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "hazardsFromWave": 3,
+        "upkeep": {
+          "edge": 5,
+          "loadBalancer": 5,
+          "service": 5,
+          "cache": 4,
+          "queue": 4,
+          "database": 6,
+          "replica": 5,
+          "firewall": 5,
+          "monitoring": 4
+        },
+        "writeShare": 0.05
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "waves": 10
+      },
+      "bonus": {
+        "maxNodes": 8
+      }
+    },
+    {
+      "id": "c29-07",
+      "chapter": 29,
+      "number": 285,
+      "seed": 29007,
+      "config": {
+        "baseSpawnInterval": 0.3537371370971965,
+        "spawnIntervalDecay": 0.9,
+        "packetSpeed": 130.0,
+        "timeoutBudget": 8.5,
+        "errorGrace": 268,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "incidents": [
+          {
+            "kind": "maintenance",
+            "wave": 3,
+            "warn": 12.0
+          },
+          {
+            "kind": "maintenance",
+            "wave": 6,
+            "warn": 12.0
+          }
+        ],
+        "hazardsFromWave": 3,
+        "startingCredits": 100
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "waves": 10
+      },
+      "bonus": {
+        "noCrashes": true
+      }
+    },
+    {
+      "id": "c29-08",
+      "chapter": 29,
+      "number": 286,
+      "seed": 29008,
+      "config": {
+        "baseSpawnInterval": 0.46374642383180475,
+        "spawnIntervalDecay": 0.9,
+        "maxRetries": 4,
+        "retryBackoff": 0.8,
+        "overloadHealthDrain": 20.0,
+        "errorGrace": 268,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "hazardsFromWave": 3
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "waves": 10
+      },
+      "bonus": {
+        "noCrashes": true
+      }
+    },
+    {
+      "id": "c29-09",
+      "chapter": 29,
+      "number": 287,
+      "seed": 29009,
+      "config": {
+        "baseSpawnInterval": 0.35292501349431743,
+        "spawnIntervalDecay": 0.9,
+        "packetSpeed": 120.0,
+        "errorGrace": 269,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "hazardsFromWave": 3,
+        "writeShare": 0.05
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "waves": 10
+      },
+      "bonus": {
+        "maxNodes": 8
+      }
+    },
+    {
+      "id": "c29-10",
+      "chapter": 29,
+      "number": 288,
+      "seed": 29010,
+      "config": {
+        "baseSpawnInterval": 0.3525203484684232,
+        "spawnIntervalDecay": 0.9,
+        "slaBp": 9970,
+        "errorGrace": 168,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "incidents": [
+          {
+            "kind": "maintenance",
+            "wave": 3,
+            "warn": 12.0
+          },
+          {
+            "kind": "maintenance",
+            "wave": 6,
+            "warn": 12.0
+          }
+        ],
+        "hazardsFromWave": 3,
+        "startingCredits": 100
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "waves": 10
+      },
+      "bonus": {
+        "noCrashes": true
+      }
+    },
+    {
+      "id": "c29-11",
+      "chapter": 29,
+      "number": 289,
+      "seed": 29011,
+      "config": {
+        "baseSpawnInterval": 0.4621530510979246,
+        "spawnIntervalDecay": 0.9,
+        "maxRetries": 4,
+        "retryBackoff": 0.8,
+        "crashCooldown": 12.0,
+        "rebootPerTap": 0.5,
+        "errorGrace": 269,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "hazardsFromWave": 3
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "waves": 10
+      },
+      "bonus": {
+        "noCrashes": true
+      }
+    },
+    {
+      "id": "c29-12",
+      "chapter": 29,
+      "number": 290,
+      "seed": 29012,
+      "config": {
+        "baseSpawnInterval": 0.35171379598889213,
+        "spawnIntervalDecay": 0.9,
+        "healRate": 6.0,
+        "errorGrace": 269,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "hazardsFromWave": 3,
+        "writeShare": 0.05
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "waves": 10
+      },
+      "bonus": {
+        "maxNodes": 8
+      }
+    },
+    {
+      "id": "c30-01",
+      "chapter": 30,
+      "number": 291,
+      "seed": 30001,
+      "config": {
+        "baseSpawnInterval": 0.449850606459658,
+        "spawnIntervalDecay": 0.9,
+        "crashCooldown": 12.0,
+        "rebootPerTap": 0.5,
+        "errorGrace": 270,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "incidents": [
+          {
+            "kind": "crash",
+            "wave": 3
+          },
+          {
+            "kind": "crash",
+            "wave": 7
+          }
+        ],
+        "hazardsFromWave": 3,
+        "startingCredits": 85
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "all": [
+          {
+            "waves": 10
+          },
+          {
+            "incident": true
+          }
+        ]
+      },
+      "bonus": {
+        "noCrashes": true
+      }
+    },
+    {
+      "id": "c30-02",
+      "chapter": 30,
+      "number": 292,
+      "seed": 30002,
+      "config": {
+        "baseSpawnInterval": 0.36858297299502424,
+        "spawnIntervalDecay": 0.9,
+        "packetSpeed": 130.0,
+        "healRate": 6.0,
+        "errorGrace": 270,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "hazardsFromWave": 3,
+        "writeShare": 0.1
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "all": [
+          {
+            "waves": 10
+          },
+          {
+            "p95": 7.0
+          }
+        ]
+      },
+      "bonus": {
+        "noCrashes": true
+      }
+    },
+    {
+      "id": "c30-03",
+      "chapter": 30,
+      "number": 293,
+      "seed": 30003,
+      "config": {
+        "baseSpawnInterval": 0.40920990959365666,
+        "spawnIntervalDecay": 0.9,
+        "spawnJitter": 0.6,
+        "errorGrace": 270,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "hazardsFromWave": 3,
+        "startingCredits": 90,
+        "upkeep": {
+          "edge": 5,
+          "loadBalancer": 5,
+          "service": 5,
+          "cache": 4,
+          "queue": 4,
+          "database": 6,
+          "replica": 5,
+          "firewall": 5,
+          "monitoring": 4
+        }
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "all": [
+          {
+            "waves": 10
+          },
+          {
+            "budget": 0
+          }
+        ]
+      },
+      "bonus": {
+        "maxNodes": 8
+      }
+    },
+    {
+      "id": "c30-04",
+      "chapter": 30,
+      "number": 294,
+      "seed": 30004,
+      "config": {
+        "baseSpawnInterval": 0.3999949272726776,
+        "spawnIntervalDecay": 0.9,
+        "gatewayWarmup": 4.0,
+        "errorGrace": 270,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "hazardsFromWave": 3,
+        "writeShare": 0.5
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "waves": 10
+      },
+      "bonus": {
+        "noCrashes": true
+      }
+    },
+    {
+      "id": "c30-05",
+      "chapter": 30,
+      "number": 295,
+      "seed": 30005,
+      "config": {
+        "baseSpawnInterval": 0.4484173356639831,
+        "spawnIntervalDecay": 0.9,
+        "boostMultiplier": 3.0,
+        "boostCooldown": 12.0,
+        "errorGrace": 270,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "incidents": [
+          {
+            "kind": "crash",
+            "wave": 3
+          },
+          {
+            "kind": "crash",
+            "wave": 7
+          }
+        ],
+        "hazardsFromWave": 3,
+        "startingCredits": 85
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "all": [
+          {
+            "waves": 10
+          },
+          {
+            "incident": true
+          }
+        ]
+      },
+      "bonus": {
+        "noCrashes": true
+      }
+    },
+    {
+      "id": "c30-06",
+      "chapter": 30,
+      "number": 296,
+      "seed": 30006,
+      "config": {
+        "baseSpawnInterval": 0.36740956397839025,
+        "spawnIntervalDecay": 0.9,
+        "packetSpeed": 130.0,
+        "errorGrace": 271,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "hazardsFromWave": 3,
+        "linkCapacity": 14,
+        "writeShare": 0.1
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "all": [
+          {
+            "waves": 10
+          },
+          {
+            "p95": 7.0
+          }
+        ]
+      },
+      "bonus": {
+        "maxNodes": 8
+      }
+    },
+    {
+      "id": "c30-07",
+      "chapter": 30,
+      "number": 297,
+      "seed": 30007,
+      "config": {
+        "baseSpawnInterval": 0.4079081979771987,
+        "spawnIntervalDecay": 0.9,
+        "errorGrace": 271,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "hazardsFromWave": 3,
+        "startingCredits": 90,
+        "upkeep": {
+          "edge": 7,
+          "loadBalancer": 7,
+          "service": 7,
+          "cache": 6,
+          "queue": 6,
+          "database": 8,
+          "replica": 7,
+          "firewall": 7,
+          "monitoring": 6
+        }
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "all": [
+          {
+            "waves": 10
+          },
+          {
+            "budget": 0
+          }
+        ]
+      },
+      "bonus": {
+        "noCrashes": true
+      }
+    },
+    {
+      "id": "c30-08",
+      "chapter": 30,
+      "number": 298,
+      "seed": 30008,
+      "config": {
+        "baseSpawnInterval": 0.3987235399327319,
+        "spawnIntervalDecay": 0.9,
+        "packetSpeed": 130.0,
+        "timeoutBudget": 8.5,
+        "errorGrace": 271,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "hazardsFromWave": 3,
+        "writeShare": 0.5
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "waves": 10
+      },
+      "bonus": {
+        "noCrashes": true
+      }
+    },
+    {
+      "id": "c30-09",
+      "chapter": 30,
+      "number": 299,
+      "seed": 30009,
+      "config": {
+        "baseSpawnInterval": 0.44699316896121877,
+        "spawnIntervalDecay": 0.9,
+        "overloadHealthDrain": 20.0,
+        "errorGrace": 271,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "incidents": [
+          {
+            "kind": "crash",
+            "wave": 3
+          },
+          {
+            "kind": "crash",
+            "wave": 7
+          }
+        ],
+        "hazardsFromWave": 3,
+        "startingCredits": 85
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "all": [
+          {
+            "waves": 10
+          },
+          {
+            "incident": true
+          }
+        ]
+      },
+      "bonus": {
+        "maxNodes": 8
+      }
+    },
+    {
+      "id": "c30-10",
+      "chapter": 30,
+      "number": 300,
+      "seed": 30010,
+      "config": {
+        "baseSpawnInterval": 0.3662436025071527,
+        "spawnIntervalDecay": 0.9,
+        "packetSpeed": 120.0,
+        "errorGrace": 271,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "hazardsFromWave": 3,
+        "writeShare": 0.1
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "all": [
+          {
+            "waves": 10
+          },
+          {
+            "p95": 7.0
+          }
+        ]
+      },
+      "bonus": {
+        "noCrashes": true
+      }
+    },
+    {
+      "id": "c30-11",
+      "chapter": 30,
+      "number": 301,
+      "seed": 30011,
+      "config": {
+        "baseSpawnInterval": 0.4066147416843169,
+        "spawnIntervalDecay": 0.9,
+        "slaBp": 9970,
+        "errorGrace": 170,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "hazardsFromWave": 3,
+        "startingCredits": 90,
+        "upkeep": {
+          "edge": 5,
+          "loadBalancer": 5,
+          "service": 5,
+          "cache": 4,
+          "queue": 4,
+          "database": 6,
+          "replica": 5,
+          "firewall": 5,
+          "monitoring": 4
+        }
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "all": [
+          {
+            "waves": 10
+          },
+          {
+            "budget": 0
+          }
+        ]
+      },
+      "bonus": {
+        "noCrashes": true
+      }
+    },
+    {
+      "id": "c30-12",
+      "chapter": 30,
+      "number": 302,
+      "seed": 30012,
+      "config": {
+        "baseSpawnInterval": 0.3613274629237068,
+        "spawnIntervalDecay": 0.9,
+        "crashCooldown": 12.0,
+        "rebootPerTap": 0.5,
+        "errorGrace": 295,
+        "upgradePool": [
+          "rateLimit",
+          "tlsOffload",
+          "compression",
+          "prefetch",
+          "healthChecks",
+          "stickySessions",
+          "autoscale",
+          "circuitBreaker",
+          "longerTtl",
+          "biggerCache",
+          "moreWorkers",
+          "batching",
+          "dbIndex",
+          "connectionPooling"
+        ],
+        "shop": [
+          "service",
+          "database",
+          "loadBalancer",
+          "cache",
+          "queue",
+          "edge",
+          "firewall",
+          "monitoring"
+        ],
+        "hazardsFromWave": 3,
+        "writeShare": 0.5
+      },
+      "board": [
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "gw-1",
+          "nodeType": "gateway",
+          "at": [
+            80.0,
+            90.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "api-1",
+          "nodeType": "service",
+          "at": [
+            240.0,
+            240.0
+          ],
+          "free": true
+        },
+        {
+          "type": "place",
+          "tick": 0,
+          "id": "db-1",
+          "nodeType": "database",
+          "at": [
+            120.0,
+            360.0
+          ],
+          "free": true
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-1",
+          "fromId": "gw-1",
+          "toId": "api-1"
+        },
+        {
+          "type": "connect",
+          "tick": 0,
+          "id": "start-2",
+          "fromId": "api-1",
+          "toId": "db-1"
+        }
+      ],
+      "goal": {
+        "waves": 10
+      },
+      "bonus": {
+        "maxNodes": 8
+      }
+    }
+  ]
+}
