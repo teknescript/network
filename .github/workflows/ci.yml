@@ -19,3 +19,8 @@ jobs:
       - run: dart pub get
       - run: dart format --output=none --set-exit-if-changed .
       - run: dart analyze --fatal-infos
+      - name: dart:math guard (sqrt only)
+        run: tool/check_dart_math.sh
+      - name: network_sim tests
+        working-directory: packages/network_sim
+        run: dart test
