@@ -4,7 +4,8 @@ publish_to: none
 environment:
   sdk: ^3.14.0
 
-# Pub workspace: members join here as they land (app/, packages/*).
-workspace: []
+# Pub workspace: members join here as they land.
+workspace:
+  - packages/network_sim
 dev_dependencies:
   lints: ^6.1.0
