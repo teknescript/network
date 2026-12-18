@@ -18,7 +18,7 @@ void main() {
       baseSpawnInterval: 0.2,
       spawnIntervalDecay: 1,
       timeoutBudget: 2,
-      errorGrace: 1000000000,
+      slaBp: 0,
       firstNewGatewayWave: 99,
     );
     final s = board([

@@ -23,7 +23,12 @@ void main() {
         in (jsonDecode(f.readAsStringSync()) as Map)['levels'] as List) {
       final l = LevelData.fromJson((j as Map).cast<String, Object?>());
       final sim = playRun(
-        startRun(seed: l.seed, config: l.config, goal: l.goal, board: l.board),
+        startRun(
+          seed: l.seed,
+          config: l.runConfig,
+          goal: l.goal,
+          board: l.board,
+        ),
         // A command after the end is a no-op live, and strict replay refuses it.
         each: (s) {
           if (!s.isOver) competent(s);

@@ -62,8 +62,7 @@ SimulationConfig _emptyHands(SimulationConfig c) =>
 SimulationConfig _rush(SimulationConfig c) =>
     c.copyWith(spawnIntervalDecay: c.spawnIntervalDecay - 0.02);
 SimulationConfig _slowWires(SimulationConfig c) => c.copyWith(packetSpeed: 120);
-SimulationConfig _strict(SimulationConfig c) =>
-    c.copyWith(slaBp: 9970, errorGrace: c.errorGrace * 5 ~/ 8);
+SimulationConfig _strict(SimulationConfig c) => c.copyWith(slaBp: 9800);
 SimulationConfig _longWaves(SimulationConfig c) => c.copyWith(waveDuration: 28);
 SimulationConfig _shortWaves(SimulationConfig c) =>
     c.copyWith(waveDuration: 14, spikeLeadTime: 5);

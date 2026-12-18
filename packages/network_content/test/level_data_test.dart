@@ -19,7 +19,7 @@ LevelData viaJson(LevelData l) => LevelData.fromJson(
 /// What a run ended as: the bot plays the level to its end.
 (GameStatus, int, int, int) verdict(LevelData l) {
   final sim = playRun(
-    startRun(seed: l.seed, config: l.config, goal: l.goal, board: l.board),
+    startRun(seed: l.seed, config: l.runConfig, goal: l.goal, board: l.board),
     each: competent,
   );
   final s = sim.state;
@@ -142,6 +142,43 @@ void main() {
       expect(heartsFor(1), 1);
       expect(heartsFor(0), 0);
       expect(heartsFor(-50), 0);
+    });
+    LevelData withBonus(Objective b) => LevelData(
+      id: tooBusy.id,
+      chapter: 1,
+      number: 1,
+      config: tooBusy.config,
+      board: tooBusy.board,
+      goal: tooBusy.goal,
+      bonus: b,
+      targetBp: 9500,
+    );
+    SimulationState won(LevelData l, int failed, {int easeBp = 10000}) {
+      final s = SimulationState(
+        seed: 1,
+        config: l.runConfig.copyWith(easeBp: easeBp),
+      );
+      s.wave = 2;
+      s.score = 400 - failed;
+      s.fail(FailureReason.noRoute, failed);
+      s.status = GameStatus.won;
+      return s;
+    }
+
+    test('stars: ring at exactly 40% is one, over it two, bonus three', () {
+      final l = withBonus(const Served(0));
+      final never = withBonus(const Served(100000));
+      expect(l.starsFor(won(l, 12)), 1);
+      expect(never.starsFor(won(never, 11)), 2);
+      expect(l.starsFor(won(l, 11)), 3);
+    });
+    test('easing no longer caps the third star', () {
+      final l = withBonus(const Served(0));
+      expect(l.starsFor(won(l, 11, easeBp: 8000)), 3);
+    });
+    test('runConfig: the target is the SLA, 90% when none is set', () {
+      expect(withBonus(const Served(0)).runConfig.slaBp, 9500);
+      expect(tooBusy.runConfig.slaBp, 9000);
     });
     test('starsFor: 0 unless won', () {
       expect(tooBusy.starsFor(SimulationState(seed: 1)), 0);

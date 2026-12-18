@@ -179,8 +179,12 @@ class SimulationState {
   /// Stars earned this run: one per objective met.
   int get stars => objectivesMet.length;
 
-  /// Extra failures allowed by a second chance.
+  /// Extra budget a second chance adds, in 1/10000 failure (v21).
   int extraGrace = 0;
+
+  /// Finished and failed requests when wave 2 began: wave 1 is free (v21).
+  int warmFinished = 0;
+  int warmFailed = 0;
 
   /// Points when the run first failed, set by a second chance. A second
   /// chance is bought (an ad or the paid unlock), so what comes after it is
@@ -228,22 +232,25 @@ class SimulationState {
   /// Every request that has finished, well or badly.
   int get requestsFinished => score + droppedPackets;
 
-  /// Failures the SLA allows so far: the grace plus the SLA's share of
-  /// every finished request, rounded down.
-  int get allowedFailures =>
-      config.errorGrace +
-      extraGrace +
-      (10000 - config.slaBp) * requestsFinished ~/ 10000;
+  /// Requests counted against the SLA: those finished since wave 2 began.
+  int get counted => wave < 2 ? 0 : requestsFinished - warmFinished;
 
-  /// Failures the SLA still allows. Negative means the budget is spent.
-  int get errorBudgetLeft => allowedFailures - droppedPackets;
+  /// Failures counted against the SLA, same window.
+  int get failed => wave < 2 ? 0 : droppedPackets - warmFailed;
 
-  /// Share of the error budget left, in basis points (0..10000).
-  int get errorBudgetBp {
-    final allowed = allowedFailures;
-    if (allowed <= 0) return 0;
-    return (errorBudgetLeft * 10000 ~/ allowed).clamp(0, 10000);
+  /// The failures the run may take, in 1/10000: the SLA's share of [counted],
+  /// at least three whole failures, plus a second chance's [extraGrace].
+  int get budgetX {
+    final sla = (10000 - config.slaBp) * counted;
+    return (sla > 30000 ? sla : 30000) + extraGrace;
   }
+
+  /// The run fails one failure past the budget.
+  bool get budgetSpent => failed * 10000 > budgetX;
+
+  /// Share of the error budget left, in basis points (0..10000); the ring.
+  int get errorBudgetBp =>
+      (10000 - failed * 100000000 ~/ budgetX).clamp(0, 10000);
 
   /// Answered share of finished requests, in basis points; 10000 before any
   /// request has finished.

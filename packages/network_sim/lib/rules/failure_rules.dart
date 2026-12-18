@@ -116,6 +116,6 @@ abstract final class FailureRules {
   /// just takes a few seconds rather than one tick.
   static void _checkGameOver(SimulationState s) {
     if (!s.isRunning) return;
-    if (s.errorBudgetLeft < 0) s.status = GameStatus.gameOver;
+    if (s.budgetSpent) s.status = GameStatus.gameOver;
   }
 }

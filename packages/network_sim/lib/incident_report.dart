@@ -363,7 +363,7 @@ class IncidentReport {
       ...kept,
       TimelineEntry(
         s.elapsedTime,
-        s.errorBudgetLeft < 0 ? 'Error budget spent' : 'Run ended by hand',
+        s.budgetSpent ? 'Error budget spent' : 'Run ended by hand',
       ),
     ];
   }

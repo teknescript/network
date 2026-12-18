@@ -101,7 +101,13 @@ class RunVerdict {
 /// played on past them until the condition held or the run failed (D7).
 /// That step bills no upkeep and opens no door, and a second chance never
 /// reopens a missed goal.
-const int rulesVersion = 20;
+///
+/// v21: the heart ring. From wave 2 the run may fail
+/// max(30000, (10000 - slaBp) * counted) + extraGrace (1/10000 failures);
+/// wave 1 is free. Floor of three failures; `errorGrace` and `easeBp` are
+/// ignored (easing removed). Second Chance: once per run, only after a
+/// budget failure, +40% of the budget. Default slaBp 9700.
+const int rulesVersion = 21;
 
 /// Longest run the server will replay: twenty minutes of game time, well
 /// past any real Endless run (wave 17 is under six) and short enough that

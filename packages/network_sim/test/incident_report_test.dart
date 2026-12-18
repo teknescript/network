@@ -18,13 +18,14 @@ void main() {
     expect(report.timeline.first.text, 'gw-2 came online');
     expect(report.timeline.last.text, 'Error budget spent');
     expect(report.prevention.first, contains('Link each new gateway'));
-    expect(report.impact, contains('99.5% availability target'));
+    expect(report.impact, contains('97.0% availability target'));
   });
 
   test('timeouts blame the node where requests waited, by its real fix', () {
     final s = SimulationState(seed: 1);
     startingBoard().forEach((c) => c.applyTo(s));
     s.nodes['api-1']!.timeoutsHere = 12;
+    s.wave = 2;
     s.fail(FailureReason.timeout, 120);
 
     final report = IncidentReport.from(s);
@@ -42,6 +43,7 @@ void main() {
     s.crashLog.add(
       const CrashEvent(nodeId: 'db-1', atTime: 31, loadAtCrash: 1),
     );
+    s.wave = 2;
     s.fail(FailureReason.rejected, 120);
 
     final report = IncidentReport.from(s);
@@ -59,6 +61,7 @@ void main() {
     s.crashLog.add(
       const CrashEvent(nodeId: 'api-1', atTime: 31, loadAtCrash: 1),
     );
+    s.wave = 2;
     s.fail(FailureReason.rejected, 120);
     expect(IncidentReport.from(s).title, 'Requests were turned away at db-1');
   });

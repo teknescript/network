@@ -19,6 +19,10 @@ abstract final class SpawnRules {
           : 0;
       if (s.combo > s.bestCombo) s.bestCombo = s.combo;
       s.failedAtWaveStart = s.droppedPackets;
+      if (wave == 2) {
+        s.warmFinished = s.requestsFinished;
+        s.warmFailed = s.droppedPackets;
+      }
       // The goal's last wave just ended and the run is decided this step: a
       // wave that will never be played is not billed and opens no door.
       if (s.goalWavesDone) return s;
@@ -332,8 +336,6 @@ abstract final class SpawnRules {
         cfg.baseSpawnInterval *
         _pow(cfg.spawnIntervalDecay, early - 1) *
         _pow(cfg.lateSpawnIntervalDecay, s.wave - early);
-    // Guarded so an uneased run's numbers stay bit for bit what they were.
-    if (cfg.easeBp != 10000) interval = interval * 10000 / cfg.easeBp;
     if (s.spikeRemaining > 0) interval /= cfg.spikeMultiplier;
     interval *= s.rng.range(1 - cfg.spawnJitter, 1 + cfg.spawnJitter);
     return interval < cfg.minSpawnInterval ? cfg.minSpawnInterval : interval;
