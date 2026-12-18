@@ -25,7 +25,7 @@ void main() {
           ],
       config: SimulationConfig(
         firstNewGatewayWave: 99,
-        errorGrace: 1000000000, // The run must outlive the incident.
+        slaBp: 0, // The run must outlive the incident.
         incidents: [Incident(kind, wave: 1, at: 2, warn: 1)],
       ),
     );
@@ -42,7 +42,7 @@ void main() {
       ],
       config: const SimulationConfig(
         firstNewGatewayWave: 99,
-        errorGrace: 1000000000,
+        slaBp: 0,
         incidents: [Incident(IncidentKind.crash, wave: 1, at: 2, warn: 1)],
       ),
     );
@@ -114,7 +114,7 @@ void main() {
         ],
         config: const SimulationConfig(
           firstNewGatewayWave: 99,
-          errorGrace: 1000000000,
+          slaBp: 0,
           startingCredits: 100,
           incidents: [Incident(IncidentKind.ddos, wave: 1, at: 2, warn: 1)],
         ),
@@ -232,7 +232,7 @@ void main() {
         firstNewGatewayWave: 99,
         startingCredits: 30,
         baseSpawnInterval: 100, // Nothing served: no income.
-        errorGrace: 1000000000,
+        slaBp: 0,
       ),
     );
     // Bought in Plan, at its plain price.

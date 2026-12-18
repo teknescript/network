@@ -37,7 +37,9 @@ void main() {
     });
 
     test('a crash clears it, so it is never permanent', () {
-      final s = board([('api', NodeType.service)]);
+      final s = board([
+        ('api', NodeType.service),
+      ], config: const SimulationConfig(slaBp: 0));
       final api = s.nodes['api']!..leaking = true;
       step(s, 60 * 40);
       expect(s.crashLog.map((c) => c.nodeId), contains('api'));

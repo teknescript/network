@@ -68,7 +68,7 @@ class SimulationFrame {
     this.objectives = const [],
     this.errorBudgetBp = 10000,
     this.uptimeBp = 10000,
-    this.slaBp = 9950,
+    this.slaBp = 9700,
     this.failed = 0,
     this.credits = 0,
     this.upkeep = 0,

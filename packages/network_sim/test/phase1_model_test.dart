@@ -12,10 +12,7 @@ import 'board.dart';
 /// NETWORK 2.0, Phase 1: the system model. One check per rule in
 /// docs/plan/network-2.0.md §2.2.
 void main() {
-  const quiet = SimulationConfig(
-    firstNewGatewayWave: 99,
-    errorGrace: 1000000000,
-  );
+  const quiet = SimulationConfig(firstNewGatewayWave: 99, slaBp: 0);
 
   group('S2/S3 directed links, strict tiers', () {
     test('legal links follow the request path; the reverse is refused', () {
@@ -227,8 +224,8 @@ void main() {
       expect(s.credits, before);
     });
 
-    test('rules version is 20 and the log round-trips its direction', () {
-      expect(rulesVersion, 20);
+    test('rules version is 21 and the log round-trips its direction', () {
+      expect(rulesVersion, 21);
       const c = ConnectNodes(3, id: 'x', fromId: 'a', toId: 'b');
       final back = PlayerCommand.fromJson(c.toJson()) as ConnectNodes;
       expect((back.fromId, back.toId), ('a', 'b'));

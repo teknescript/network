@@ -50,7 +50,7 @@ class SimulationConfig {
     this.boostDuration = 5,
     this.boostCooldown = 20,
     this.rebootPerTap = 1,
-    this.slaBp = 9950,
+    this.slaBp = 9700,
     this.errorGrace = 100,
     this.upgradePool,
     this.shop,
@@ -231,16 +231,14 @@ class SimulationConfig {
 
   // ---- error budget ----------------------------------------------------------
 
-  /// The SLA: the share of finished requests that must be answered, in
-  /// basis points (9950 is 99.5%). The run ends when failed requests exceed
-  /// `errorGrace + (10000 - slaBp) * finished ~/ 10000`. Integers only, so
-  /// every platform agrees on the request that ends a run.
+  /// The SLA target: the share of requests that must be answered, in basis
+  /// points (9700 is 97%). From wave 2 the run may fail
+  /// `max(3, (10000 - slaBp) * counted / 10000)` requests (v21). Integers
+  /// only, so every platform agrees on the request that ends a run.
   final int slaBp;
 
-  /// Failures allowed on top of the SLA's share. At 99.5% the share is one
-  /// failure in two hundred, so without it the first lost request of a run
-  /// would end it; it also stands in for the slack the old 95% target gave
-  /// a long level (the generator sizes it to the level).
+  /// Ignored since v21 (the budget has a floor of three failures instead);
+  /// still parsed so older level files round-trip.
   final int errorGrace;
 
   /// Upgrades for sale, or null for all of them. A level sells only what
@@ -382,11 +380,8 @@ class SimulationConfig {
   /// a replica; writes must reach a queue or the primary.
   final double writeShare;
 
-  /// Traffic rate in basis points of the level's own (Q5, adaptive easing):
-  /// 10000 plays it as generated, 8000 sends 80% of the requests (every
-  /// spawn interval times 10000 / easeBp). Only a campaign level's run sets
-  /// it, from the player's losses there; Endless, Daily and Weekly always
-  /// play 10000. Part of the run's config, so a replay rebuilds it exactly.
+  /// Ignored since v21 (easing is gone); still parsed so older files and
+  /// logs round-trip.
   final int easeBp;
 
   /// A door sends no visitors while it has no route through a server to a

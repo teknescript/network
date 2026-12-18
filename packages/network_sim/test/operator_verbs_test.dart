@@ -299,7 +299,11 @@ void main() {
   });
 
   test('a run using all six verbs replays to the same verdict, strictly', () {
-    const config = SimulationConfig(hazardsFromWave: 1, hazardEvery: 1);
+    const config = SimulationConfig(
+      hazardsFromWave: 1,
+      hazardEvery: 1,
+      slaBp: 0,
+    );
     final live = GameSimulation.seeded(11, config: config);
     startingBoard().forEach(live.submit);
     final s = live.state;

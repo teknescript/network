@@ -687,30 +687,27 @@ class RunWave extends PlayerCommand {
   }
 }
 
-/// Brings a finished run back with 40% of its error budget: the "second
-/// chance" a player buys with Cycles. Recorded like any edit, so a replay
-/// reproduces it.
+/// Brings a run that spent its error budget back with 40% more budget: the
+/// "second chance" a player buys with Cycles. Once per run. Recorded like any
+/// edit, so a replay reproduces it.
 class SecondChance extends PlayerCommand {
   const SecondChance(super.tick);
-
-  /// Share of the allowed failures left after it, in basis points.
-  static const int restoredBp = 4000;
 
   @override
   Map<String, Object?> toJson() => {'type': 'second', 'tick': tick};
 
   @override
   void applyTo(SimulationState state) {
-    // A goal missed when its waves ended is final: more budget cannot
-    // change it (v20).
-    if (state.status != GameStatus.gameOver || state.goalMissed) return;
-    // The extra grace that makes the failures so far (10000 - restoredBp) of
-    // the allowed ones, rounded down so the budget left is at most
-    // [restoredBp] of it.
-    final base = state.allowedFailures - state.extraGrace;
-    state.extraGrace =
-        state.droppedPackets * 10000 ~/ (10000 - restoredBp) - base;
-    state.firstLifePoints ??= state.points;
+    // Only a spent budget: not a missed goal (v20), not a run the player
+    // ended, and not a second time (v21).
+    if (state.status != GameStatus.gameOver ||
+        !state.budgetSpent ||
+        state.goalMissed ||
+        state.firstLifePoints != null) {
+      return;
+    }
+    state.extraGrace = state.budgetX * 4 ~/ 10;
+    state.firstLifePoints = state.points;
     state.status = GameStatus.running;
   }
 }

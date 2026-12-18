@@ -1,4 +1,5 @@
 import 'package:test/test.dart';
+import 'package:network_sim/simulation_config.dart';
 import 'package:network_sim/game_simulation.dart';
 import 'package:network_sim/objectives.dart';
 import 'package:network_sim/run_goals.dart';
@@ -34,18 +35,17 @@ void main() {
     expect(s.points - before.$2, served * 2);
   });
 
-  test('a second chance revives the run with 40% of its error budget', () {
-    final s = SimulationState(seed: 1);
+  test('a second chance revives the run with 40% more budget', () {
+    final s = SimulationState(seed: 1)
+      ..wave = 2
+      ..elapsedTime = const SimulationConfig().waveDuration;
     s.fail(FailureReason.noRoute, 500);
     final sim = GameSimulation(state: s)..stepExact(1);
     expect(sim.isOver, isTrue);
+    final budget = s.budgetX;
     sim.submit(const SecondChance(0));
     expect(sim.isOver, isFalse);
-    // Rounded down: at most 40% left, never a whole failure short of it.
-    expect(
-      s.errorBudgetBp,
-      inInclusiveRange(SecondChance.restoredBp - 10, SecondChance.restoredBp),
-    );
+    expect(s.extraGrace, budget * 4 ~/ 10);
   });
 
   test('a second chance never buys rank, and a replay keeps it so', () {

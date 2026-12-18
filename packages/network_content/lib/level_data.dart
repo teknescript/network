@@ -54,9 +54,13 @@ class LevelData {
   /// A template's lesson by its key; the app maps it to teaching steps.
   final String? lesson;
 
-  /// Error-budget target in basis points (0 to 10000 exclusive), or null
-  /// until the ring rules land (v21).
+  /// Error-budget target in basis points (0 to 10000 exclusive): the SLA the
+  /// level's run is judged by. Null plays 9000 (see [runConfig]).
   final int? targetBp;
+
+  /// The config a run of this level plays: [config] with the target as its
+  /// SLA. Every level run is built from this, never from [config].
+  SimulationConfig get runConfig => config.copyWith(slaBp: targetBp ?? 9000);
 
   static const _keys = {
     'id',
@@ -117,13 +121,11 @@ class LevelData {
 
   /// 0 if the level was not won. Otherwise one star for winning, a second for
   /// keeping over 40% of the error budget, and the third for also meeting
-  /// the bonus. A clear on eased traffic (Q5) stops at two: the third is
-  /// for the level as generated.
+  /// the bonus.
   int starsFor(SimulationState s) {
     if (s.status != GameStatus.won) return 0;
-    final hearts = heartsFor(s.errorBudgetBp);
-    if (hearts < heartsForSecondStar) return 1;
-    return bonus.isMet(s) && s.config.easeBp == 10000 ? 3 : 2;
+    if (s.errorBudgetBp <= 4000) return 1;
+    return bonus.isMet(s) ? 3 : 2;
   }
 }
 
@@ -161,7 +163,7 @@ List<String> validate(LevelData l) {
   }
   if (p.isEmpty) {
     // Every starting box must land on its own tile and every link on boxes.
-    final s = SimulationState(seed: 1, config: l.config);
+    final s = SimulationState(seed: 1, config: l.runConfig);
     try {
       for (final c in l.board) {
         c.applyTo(s);

@@ -26,7 +26,8 @@ abstract final class GameRules {
     // is a loss. A goal with waves is decided when they end (v20): a run
     // never plays on past them waiting for the rest of the goal.
     if (s.isRunning && s.goal != null) {
-      if (s.goal!.isMet(s)) {
+      final waveless = s.goal!.waves == null;
+      if ((waveless || s.goalWavesDone) && s.goal!.isMet(s)) {
         s.status = GameStatus.won;
       } else if (s.goalWavesDone) {
         s.status = GameStatus.gameOver;

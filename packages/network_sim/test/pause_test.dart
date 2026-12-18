@@ -67,6 +67,8 @@ void main() {
 
   test('the run holds a post-mortem frame from the moment it ended', () {
     final s = board([('gw', NodeType.gateway), ('db', NodeType.database)]);
+    s.wave = 2;
+    s.elapsedTime = s.config.waveDuration;
     s.fail(FailureReason.noRoute, 1000);
     final sim = GameSimulation(state: s);
 

@@ -22,7 +22,7 @@ SimulationState replayGolden(
   l.seed,
   log,
   untilTick: endTick,
-  config: l.config,
+  config: l.runConfig,
   goal: l.goal,
   strict: true,
 ).state;
