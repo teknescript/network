@@ -98,7 +98,7 @@
     "debrief": "An architect keeps every link short and every box under its limit. The number teams watch is the p95: the slowest answer most users ever see."
   },
   "c3-04": {
-    "title": "Architect 4",
+    "title": "Architect 3",
     "brief": "Requests travel slower and must come back fast: nineteen in twenty within 7 seconds. Keep every link short and every box under its line.",
     "goalText": "Survive 6 waves, answers within 7 s",
     "bonusText": "No crashes",
@@ -112,7 +112,7 @@
     "debrief": "An architect keeps every link short and every box under its limit. The number teams watch is the p95: the slowest answer most users ever see."
   },
   "c3-06": {
-    "title": "Architect 6",
+    "title": "Architect 4",
     "brief": "Requests travel slower and must come back fast: nineteen in twenty within 7 seconds. Keep every link short and every box under its line.",
     "goalText": "Survive 6 waves, answers within 7 s",
     "bonusText": "Use at most 7 boxes",
@@ -140,7 +140,7 @@
     "debrief": "Long links time requests out. Keep the database next to the services."
   },
   "c4-04": {
-    "title": "Long distance 4",
+    "title": "Long distance 3",
     "brief": "Traffic grows every wave, and 2 more gateways open along the way. Every answer earns a credit; spend them on the box that fills first.",
     "goalText": "Survive 6 waves",
     "bonusText": "No crashes",
@@ -154,7 +154,7 @@
     "debrief": "Long links time requests out. Keep the database next to the services."
   },
   "c4-06": {
-    "title": "Long distance 6",
+    "title": "Long distance 4",
     "brief": "Traffic grows every wave, and 2 more gateways open along the way. Every answer earns a credit; spend them on the box that fills first.",
     "goalText": "Survive 6 waves",
     "bonusText": "Use at most 7 boxes",
@@ -182,7 +182,7 @@
     "debrief": "Inherited systems hide their bottleneck. Find it before it finds you."
   },
   "c5-04": {
-    "title": "Inherited mess 4",
+    "title": "Inherited mess 3",
     "brief": "Requests travel slower and must come back fast: nineteen in twenty within 7 seconds. Keep every link short and every box under its line.",
     "goalText": "Survive 7 waves, answers within 7 s",
     "bonusText": "No crashes",
@@ -196,7 +196,7 @@
     "debrief": "Inherited systems hide their bottleneck. Find it before it finds you."
   },
   "c5-06": {
-    "title": "Inherited mess 6",
+    "title": "Inherited mess 4",
     "brief": "Requests travel slower and must come back fast: nineteen in twenty within 7 seconds. Keep every link short and every box under its line.",
     "goalText": "Survive 8 waves, answers within 7 s",
     "bonusText": "Use at most 8 boxes",
@@ -224,7 +224,7 @@
     "debrief": "Every new region is a new gateway. Link it before its traffic arrives."
   },
   "c6-04": {
-    "title": "New regions 4",
+    "title": "New regions 2",
     "brief": "A new region opens every other wave. You can afford a load balancer: put it in front of the services and link every gateway to it.",
     "goalText": "Survive 9 waves",
     "bonusText": "No crashes",
@@ -245,7 +245,7 @@
     "debrief": "Every new region is a new gateway. Link it before its traffic arrives."
   },
   "c6-07": {
-    "title": "New regions 7",
+    "title": "New regions 3",
     "brief": "A new region opens every other wave. You can afford a load balancer: put it in front of the services and link every gateway to it.",
     "goalText": "Survive 9 waves",
     "bonusText": "No crashes",
@@ -266,7 +266,7 @@
     "debrief": "Every new region is a new gateway. Link it before its traffic arrives."
   },
   "c6-10": {
-    "title": "New regions 10",
+    "title": "New regions 4",
     "brief": "A new region opens every other wave. You can afford a load balancer: put it in front of the services and link every gateway to it.",
     "goalText": "Survive 9 waves",
     "bonusText": "No crashes",
@@ -287,7 +287,7 @@
     "debrief": "A load balancer without health checks is one that sends traffic to the dead. The check is the first upgrade every real one gets."
   },
   "c7-03": {
-    "title": "Blind balancer 3",
+    "title": "Blind balancer 2",
     "brief": "A service will fail mid-run. Your load balancer cannot tell: it keeps sending there, and every one of those requests is lost. Health checks are for sale.",
     "goalText": "Survive 9 waves and the incident",
     "bonusText": "Use at most 8 boxes",
@@ -315,7 +315,7 @@
     "debrief": "A load balancer without health checks is one that sends traffic to the dead. The check is the first upgrade every real one gets."
   },
   "c7-07": {
-    "title": "Blind balancer 7",
+    "title": "Blind balancer 3",
     "brief": "A service will fail mid-run. Your load balancer cannot tell: it keeps sending there, and every one of those requests is lost. Health checks are for sale.",
     "goalText": "Survive 9 waves and the incident",
     "bonusText": "No crashes",
@@ -336,7 +336,7 @@
     "debrief": "A load balancer without health checks is one that sends traffic to the dead. The check is the first upgrade every real one gets."
   },
   "c7-10": {
-    "title": "Blind balancer 10",
+    "title": "Blind balancer 4",
     "brief": "A service will fail mid-run. Your load balancer cannot tell: it keeps sending there, and every one of those requests is lost. Health checks are for sale.",
     "goalText": "Survive 9 waves and the incident",
     "bonusText": "No crashes",
@@ -364,7 +364,7 @@
     "debrief": "Upgrades trade one thing for another. Read the trade before you buy."
   },
   "c8-04": {
-    "title": "Real tools 4",
+    "title": "Real tools 2",
     "brief": "A new region opens every other wave. You can afford a load balancer: put it in front of the services and link every gateway to it.",
     "goalText": "Survive 9 waves",
     "bonusText": "No crashes",
@@ -385,7 +385,7 @@
     "debrief": "Every new region is a new gateway. Link it before its traffic arrives."
   },
   "c8-07": {
-    "title": "Real tools 7",
+    "title": "Real tools 3",
     "brief": "One real tool is for sale, and you can afford it. Tap the box it fits and install it; read the trade before the rush.",
     "goalText": "Survive 10 waves",
     "bonusText": "No crashes",
@@ -406,7 +406,7 @@
     "debrief": "Upgrades trade one thing for another. Read the trade before you buy."
   },
   "c8-10": {
-    "title": "Real tools 10",
+    "title": "Real tools 4",
     "brief": "A new region opens every other wave. You can afford a load balancer: put it in front of the services and link every gateway to it.",
     "goalText": "Survive 10 waves",
     "bonusText": "No crashes",
@@ -434,7 +434,7 @@
     "debrief": "A flash sale is a spike with a date on it. Build before it lands."
   },
   "c9-04": {
-    "title": "Flash sales 4",
+    "title": "Flash sales 2",
     "brief": "A service will fail mid-run. Your load balancer cannot tell: it keeps sending there, and every one of those requests is lost. Health checks are for sale.",
     "goalText": "Survive 10 waves and the incident",
     "bonusText": "No crashes",
@@ -455,7 +455,7 @@
     "debrief": "A load balancer without health checks is one that sends traffic to the dead. The check is the first upgrade every real one gets."
   },
   "c9-07": {
-    "title": "Flash sales 7",
+    "title": "Flash sales 3",
     "brief": "A sale ends every wave: the spike is bigger and lasts longer, and you see it coming ten seconds out. Build before it lands.",
     "goalText": "Survive 10 waves",
     "bonusText": "No crashes",
@@ -476,7 +476,7 @@
     "debrief": "A flash sale is a spike with a date on it. Build before it lands."
   },
   "c9-10": {
-    "title": "Flash sales 10",
+    "title": "Flash sales 4",
     "brief": "A service will fail mid-run. Your load balancer cannot tell: it keeps sending there, and every one of those requests is lost. Health checks are for sale.",
     "goalText": "Survive 10 waves and the incident",
     "bonusText": "No crashes",
@@ -511,7 +511,7 @@
     "debrief": "A lean board costs less and is easier to watch. Fewer, better boxes."
   },
   "c10-05": {
-    "title": "On a budget 5",
+    "title": "On a budget 2",
     "brief": "Traffic grows every wave, and 3 more gateways open along the way. Every answer earns a credit; spend them on the box that fills first.",
     "goalText": "Survive 10 waves",
     "bonusText": "No crashes",
@@ -539,14 +539,14 @@
     "debrief": "Buying a copy of a busy service is scaling out, the most common fix."
   },
   "c10-09": {
-    "title": "On a budget 9",
+    "title": "On a budget 3",
     "brief": "A new region opens every other wave. You can afford a load balancer: put it in front of the services and link every gateway to it.",
     "goalText": "Survive 10 waves",
     "bonusText": "Use at most 8 boxes",
     "debrief": "Every new region is a new gateway. Link it before its traffic arrives."
   },
   "c10-10": {
-    "title": "On a budget 10",
+    "title": "On a budget 4",
     "brief": "Every box costs more to keep running, and the run must end in credit. Fewer, better boxes.",
     "goalText": "Survive 10 waves in credit",
     "bonusText": "No crashes",
@@ -574,7 +574,7 @@
     "debrief": "Most traffic reads. A cache answers repeats from memory; a replica is a second copy that answers reads. Both keep the primary free for writes."
   },
   "c11-04": {
-    "title": "Read heavy 4",
+    "title": "Read heavy 2",
     "brief": "Nineteen requests in twenty only read. The database cannot answer them all: put a cache between the services and the database, or clone it for a replica that takes the reads.",
     "goalText": "Survive 10 waves",
     "bonusText": "No crashes",
@@ -595,7 +595,7 @@
     "debrief": "Most traffic reads. A cache answers repeats from memory; a replica is a second copy that answers reads. Both keep the primary free for writes."
   },
   "c11-07": {
-    "title": "Read heavy 7",
+    "title": "Read heavy 3",
     "brief": "Nineteen requests in twenty only read. The database cannot answer them all: put a cache between the services and the database, or clone it for a replica that takes the reads.",
     "goalText": "Survive 10 waves",
     "bonusText": "No crashes",
@@ -616,7 +616,7 @@
     "debrief": "Most traffic reads. A cache answers repeats from memory; a replica is a second copy that answers reads. Both keep the primary free for writes."
   },
   "c11-10": {
-    "title": "Read heavy 10",
+    "title": "Read heavy 4",
     "brief": "Nineteen requests in twenty only read. The database cannot answer them all: put a cache between the services and the database, or clone it for a replica that takes the reads.",
     "goalText": "Survive 10 waves",
     "bonusText": "No crashes",
@@ -644,7 +644,7 @@
     "debrief": "Upgrades trade one thing for another. Read the trade before you buy."
   },
   "c12-04": {
-    "title": "Saved answers 4",
+    "title": "Saved answers 2",
     "brief": "Nineteen requests in twenty only read. The database cannot answer them all: put a cache between the services and the database, or clone it for a replica that takes the reads.",
     "goalText": "Survive 10 waves",
     "bonusText": "No crashes",
@@ -665,7 +665,7 @@
     "debrief": "Most traffic reads. A cache answers repeats from memory; a replica is a second copy that answers reads. Both keep the primary free for writes."
   },
   "c12-07": {
-    "title": "Saved answers 7",
+    "title": "Saved answers 3",
     "brief": "One real tool is for sale, and you can afford it. Tap the box it fits and install it; read the trade before the rush.",
     "goalText": "Survive 10 waves",
     "bonusText": "No crashes",
@@ -686,7 +686,7 @@
     "debrief": "Upgrades trade one thing for another. Read the trade before you buy."
   },
   "c12-10": {
-    "title": "Saved answers 10",
+    "title": "Saved answers 4",
     "brief": "Nineteen requests in twenty only read. The database cannot answer them all: put a cache between the services and the database, or clone it for a replica that takes the reads.",
     "goalText": "Survive 10 waves",
     "bonusText": "No crashes",
@@ -714,7 +714,7 @@
     "debrief": "A cache stampede is the cache going quiet and the database taking every read at once. Real teams stagger expiry; here, a replica holds."
   },
   "c13-04": {
-    "title": "Stampede 4",
+    "title": "Stampede 2",
     "brief": "A cache is in place. Mid-run every answer in it expires at once, and every read goes to the database until it refills. Have it ready for the flood.",
     "goalText": "Survive 10 waves and the incident",
     "bonusText": "No crashes",
@@ -735,7 +735,7 @@
     "debrief": "A cache stampede is the cache going quiet and the database taking every read at once. Real teams stagger expiry; here, a replica holds."
   },
   "c13-07": {
-    "title": "Stampede 7",
+    "title": "Stampede 3",
     "brief": "A cache is in place. Mid-run every answer in it expires at once, and every read goes to the database until it refills. Have it ready for the flood.",
     "goalText": "Survive 10 waves and the incident",
     "bonusText": "No crashes",
@@ -756,7 +756,7 @@
     "debrief": "A cache stampede is the cache going quiet and the database taking every read at once. Real teams stagger expiry; here, a replica holds."
   },
   "c13-10": {
-    "title": "Stampede 10",
+    "title": "Stampede 4",
     "brief": "A cache is in place. Mid-run every answer in it expires at once, and every read goes to the database until it refills. Have it ready for the flood.",
     "goalText": "Survive 10 waves and the incident",
     "bonusText": "No crashes",
@@ -784,7 +784,7 @@
     "debrief": "A migration is two systems for a while. Keep both answering."
   },
   "c14-04": {
-    "title": "The migration 4",
+    "title": "The migration 2",
     "brief": "Nineteen requests in twenty only read. The database cannot answer them all: put a cache between the services and the database, or clone it for a replica that takes the reads.",
     "goalText": "Survive 10 waves",
     "bonusText": "No crashes",
@@ -805,7 +805,7 @@
     "debrief": "Most traffic reads. A cache answers repeats from memory; a replica is a second copy that answers reads. Both keep the primary free for writes."
   },
   "c14-07": {
-    "title": "The migration 7",
+    "title": "The migration 3",
     "brief": "The database goes down for maintenance twice this run, with warning. You can afford a second one: keep both answering.",
     "goalText": "Survive 10 waves",
     "bonusText": "No crashes",
@@ -826,7 +826,7 @@
     "debrief": "A migration is two systems for a while. Keep both answering."
   },
   "c14-10": {
-    "title": "The migration 10",
+    "title": "The migration 4",
     "brief": "Nineteen requests in twenty only read. The database cannot answer them all: put a cache between the services and the database, or clone it for a replica that takes the reads.",
     "goalText": "Survive 10 waves",
     "bonusText": "No crashes",
@@ -861,21 +861,21 @@
     "debrief": "An architect keeps every link short and every box under its limit. The number teams watch is the p95: the slowest answer most users ever see."
   },
   "c15-05": {
-    "title": "Second exam 5",
+    "title": "Second exam 2",
     "brief": "A cache is in place. Mid-run every answer in it expires at once, and every read goes to the database until it refills. Have it ready for the flood.",
     "goalText": "Survive 10 waves and the incident",
     "bonusText": "No crashes",
     "debrief": "A cache stampede is the cache going quiet and the database taking every read at once. Real teams stagger expiry; here, a replica holds."
   },
   "c15-06": {
-    "title": "Second exam 6",
+    "title": "Second exam 3",
     "brief": "Every box costs more to keep running, and the run must end in credit. Fewer, better boxes.",
     "goalText": "Survive 10 waves in credit",
     "bonusText": "Use at most 8 boxes",
     "debrief": "A lean board costs less and is easier to watch. Fewer, better boxes."
   },
   "c15-07": {
-    "title": "Second exam 7",
+    "title": "Second exam 4",
     "brief": "Requests travel slower and must come back fast: nineteen in twenty within 7 seconds. Keep every link short and every box under its line.",
     "goalText": "Survive 10 waves, answers within 7 s",
     "bonusText": "No crashes",
@@ -917,7 +917,7 @@
     "debrief": "A queue turns a write the user waits for into a job nobody waits for. It is how real systems take more writes than a database can."
   },
   "c16-03": {
-    "title": "Write storm 3",
+    "title": "Write storm 2",
     "brief": "Half of every wave writes, and a database takes writes slowly. A queue answers a write at once and hands it to the database when it is ready. Link a service to the queue, and the queue back to a service.",
     "goalText": "Survive 10 waves",
     "bonusText": "Use at most 8 boxes",
@@ -945,7 +945,7 @@
     "debrief": "A queue turns a write the user waits for into a job nobody waits for. It is how real systems take more writes than a database can."
   },
   "c16-07": {
-    "title": "Write storm 7",
+    "title": "Write storm 3",
     "brief": "Half of every wave writes, and a database takes writes slowly. A queue answers a write at once and hands it to the database when it is ready. Link a service to the queue, and the queue back to a service.",
     "goalText": "Survive 10 waves",
     "bonusText": "No crashes",
@@ -966,7 +966,7 @@
     "debrief": "A queue turns a write the user waits for into a job nobody waits for. It is how real systems take more writes than a database can."
   },
   "c16-10": {
-    "title": "Write storm 10",
+    "title": "Write storm 4",
     "brief": "Half of every wave writes, and a database takes writes slowly. A queue answers a write at once and hands it to the database when it is ready. Link a service to the queue, and the queue back to a service.",
     "goalText": "Survive 10 waves",
     "bonusText": "No crashes",
@@ -980,7 +980,7 @@
     "debrief": "Upgrades trade one thing for another. Read the trade before you buy."
   },
   "c17-02": {
-    "title": "The backlog 2",
+    "title": "The backlog 1",
     "brief": "Half of every wave writes, and a database takes writes slowly. A queue answers a write at once and hands it to the database when it is ready. Link a service to the queue, and the queue back to a service.",
     "goalText": "Survive 10 waves",
     "bonusText": "No crashes",
@@ -1001,14 +1001,14 @@
     "debrief": "A queue turns a write the user waits for into a job nobody waits for. It is how real systems take more writes than a database can."
   },
   "c17-05": {
-    "title": "The backlog 5",
+    "title": "The backlog 2",
     "brief": "One real tool is for sale, and you can afford it. Tap the box it fits and install it; read the trade before the rush.",
     "goalText": "Survive 10 waves",
     "bonusText": "No crashes",
     "debrief": "Upgrades trade one thing for another. Read the trade before you buy."
   },
   "c17-06": {
-    "title": "The backlog 6",
+    "title": "The backlog 3",
     "brief": "Half of every wave writes, and a database takes writes slowly. A queue answers a write at once and hands it to the database when it is ready. Link a service to the queue, and the queue back to a service.",
     "goalText": "Survive 10 waves",
     "bonusText": "Use at most 8 boxes",
@@ -1022,7 +1022,7 @@
     "debrief": "Upgrades trade one thing for another. Read the trade before you buy."
   },
   "c17-08": {
-    "title": "The backlog 8",
+    "title": "The backlog 4",
     "brief": "Half of every wave writes, and a database takes writes slowly. A queue answers a write at once and hands it to the database when it is ready. Link a service to the queue, and the queue back to a service.",
     "goalText": "Survive 10 waves",
     "bonusText": "No crashes",
@@ -1071,7 +1071,7 @@
     "debrief": "A flash sale is a spike with a date on it. Build before it lands."
   },
   "c18-05": {
-    "title": "Black Friday 5",
+    "title": "Black Friday 1",
     "brief": "Half of every wave writes, and a database takes writes slowly. A queue answers a write at once and hands it to the database when it is ready. Link a service to the queue, and the queue back to a service.",
     "goalText": "Survive 10 waves",
     "bonusText": "No crashes",
@@ -1085,21 +1085,21 @@
     "debrief": "Most traffic reads. A cache answers repeats from memory; a replica is a second copy that answers reads. Both keep the primary free for writes."
   },
   "c18-07": {
-    "title": "Black Friday 7",
+    "title": "Black Friday 2",
     "brief": "A sale ends every wave: the spike is bigger and lasts longer, and you see it coming ten seconds out. Build before it lands.",
     "goalText": "Survive 10 waves",
     "bonusText": "No crashes",
     "debrief": "A flash sale is a spike with a date on it. Build before it lands."
   },
   "c18-08": {
-    "title": "Black Friday 8",
+    "title": "Black Friday 3",
     "brief": "Half of every wave writes, and a database takes writes slowly. A queue answers a write at once and hands it to the database when it is ready. Link a service to the queue, and the queue back to a service.",
     "goalText": "Survive 10 waves",
     "bonusText": "No crashes",
     "debrief": "A queue turns a write the user waits for into a job nobody waits for. It is how real systems take more writes than a database can."
   },
   "c18-09": {
-    "title": "Black Friday 9",
+    "title": "Black Friday 4",
     "brief": "Nineteen requests in twenty only read. The database cannot answer them all: put a cache between the services and the database, or clone it for a replica that takes the reads.",
     "goalText": "Survive 10 waves",
     "bonusText": "Use at most 8 boxes",
@@ -1120,7 +1120,7 @@
     "debrief": "Every new region is a new gateway. Link it before its traffic arrives."
   },
   "c19-02": {
-    "title": "Global launch 2",
+    "title": "Global launch 1",
     "brief": "The database goes down for maintenance twice this run, with warning. You can afford a second one: keep both answering.",
     "goalText": "Survive 10 waves",
     "bonusText": "No crashes",
@@ -1134,7 +1134,7 @@
     "debrief": "A queue turns a write the user waits for into a job nobody waits for. It is how real systems take more writes than a database can."
   },
   "c19-04": {
-    "title": "Global launch 4",
+    "title": "Global launch 2",
     "brief": "A new region opens every other wave. You can afford a load balancer: put it in front of the services and link every gateway to it.",
     "goalText": "Survive 10 waves",
     "bonusText": "No crashes",
@@ -1169,14 +1169,14 @@
     "debrief": "A migration is two systems for a while. Keep both answering."
   },
   "c19-09": {
-    "title": "Global launch 9",
+    "title": "Global launch 3",
     "brief": "Half of every wave writes, and a database takes writes slowly. A queue answers a write at once and hands it to the database when it is ready. Link a service to the queue, and the queue back to a service.",
     "goalText": "Survive 10 waves",
     "bonusText": "Use at most 8 boxes",
     "debrief": "A queue turns a write the user waits for into a job nobody waits for. It is how real systems take more writes than a database can."
   },
   "c19-10": {
-    "title": "Global launch 10",
+    "title": "Global launch 4",
     "brief": "A new region opens every other wave. You can afford a load balancer: put it in front of the services and link every gateway to it.",
     "goalText": "Survive 10 waves",
     "bonusText": "No crashes",
@@ -1197,7 +1197,7 @@
     "debrief": "An architect keeps every link short and every box under its limit. The number teams watch is the p95: the slowest answer most users ever see."
   },
   "c20-03": {
-    "title": "Third exam 3",
+    "title": "Third exam 2",
     "brief": "A new region opens every other wave. You can afford a load balancer: put it in front of the services and link every gateway to it.",
     "goalText": "Survive 10 waves",
     "bonusText": "Use at most 8 boxes",
@@ -1239,7 +1239,7 @@
     "debrief": "A lean board costs less and is easier to watch. Fewer, better boxes."
   },
   "c20-09": {
-    "title": "Third exam 9",
+    "title": "Third exam 3",
     "brief": "A sale ends every wave: the spike is bigger and lasts longer, and you see it coming ten seconds out. Build before it lands.",
     "goalText": "Survive 10 waves",
     "bonusText": "Use at most 8 boxes",
@@ -1267,7 +1267,7 @@
     "debrief": "An architect keeps every link short and every box under its limit. The number teams watch is the p95: the slowest answer most users ever see."
   },
   "c20-13": {
-    "title": "Third exam 13",
+    "title": "Third exam 4",
     "brief": "A new region opens every other wave. You can afford a load balancer: put it in front of the services and link every gateway to it.",
     "goalText": "Survive 10 waves",
     "bonusText": "No crashes",
@@ -1295,7 +1295,7 @@
     "debrief": "A content delivery network is copies of popular answers near the users. It is the biggest single cut in traffic most sites make."
   },
   "c21-04": {
-    "title": "Worldwide 4",
+    "title": "Worldwide 2",
     "brief": "Users are far away and the wires are slow. An edge next to a gateway answers its reads before they cross the world. Put one after each gateway.",
     "goalText": "Survive 10 waves, answers within 7 s",
     "bonusText": "No crashes",
@@ -1316,7 +1316,7 @@
     "debrief": "A content delivery network is copies of popular answers near the users. It is the biggest single cut in traffic most sites make."
   },
   "c21-07": {
-    "title": "Worldwide 7",
+    "title": "Worldwide 3",
     "brief": "Users are far away and the wires are slow. An edge next to a gateway answers its reads before they cross the world. Put one after each gateway.",
     "goalText": "Survive 10 waves, answers within 7 s",
     "bonusText": "No crashes",
@@ -1351,7 +1351,7 @@
     "debrief": "A content delivery network is copies of popular answers near the users. It is the biggest single cut in traffic most sites make."
   },
   "c21-12": {
-    "title": "Worldwide 12",
+    "title": "Worldwide 4",
     "brief": "Users are far away and the wires are slow. An edge next to a gateway answers its reads before they cross the world. Put one after each gateway.",
     "goalText": "Survive 10 waves, answers within 7 s",
     "bonusText": "Use at most 8 boxes",
@@ -1379,7 +1379,7 @@
     "debrief": "A denial-of-service attack is junk that looks like users. A rate limit counts requests per client and refuses the ones over a line."
   },
   "c22-04": {
-    "title": "Under attack 4",
+    "title": "Under attack 2",
     "brief": "Junk traffic floods a gateway mid-run, twice the real traffic, and it takes room everywhere. A rate limit on the gateway drops it for free.",
     "goalText": "Survive 10 waves and the incident",
     "bonusText": "No crashes",
@@ -1407,7 +1407,7 @@
     "debrief": "A denial-of-service attack is junk that looks like users. A rate limit counts requests per client and refuses the ones over a line."
   },
   "c22-08": {
-    "title": "Under attack 8",
+    "title": "Under attack 3",
     "brief": "Junk traffic floods a gateway mid-run, twice the real traffic, and it takes room everywhere. A rate limit on the gateway drops it for free.",
     "goalText": "Survive 10 waves and the incident",
     "bonusText": "No crashes",
@@ -1421,7 +1421,7 @@
     "debrief": "A denial-of-service attack is junk that looks like users. A rate limit counts requests per client and refuses the ones over a line."
   },
   "c22-10": {
-    "title": "Under attack 10",
+    "title": "Under attack 4",
     "brief": "Junk traffic floods a gateway mid-run, twice the real traffic, and it takes room everywhere. A rate limit on the gateway drops it for free.",
     "goalText": "Survive 10 waves and the incident",
     "bonusText": "No crashes",
@@ -2112,5 +2112,68 @@
     "goalText": "Survive 10 waves",
     "bonusText": "Use at most 8 boxes",
     "debrief": "You kept it online. That is the whole job: connect the dots, watch the load, keep the system up. Endless is waiting."
+  },
+  "r1-12": {
+    "title": "Keeping up 1",
+    "brief": "Traffic grows every wave, and 1 more gateway opens along the way. Every answer earns a credit; spend them on the box that fills first.",
+    "goalText": "Survive 5 waves",
+    "bonusText": "No crashes",
+    "debrief": "Buying a copy of a busy service is scaling out, the most common fix."
+  },
+  "r1-13": {
+    "title": "Keeping up 2",
+    "brief": "Traffic grows every wave, and 1 more gateway opens along the way. Every answer earns a credit; spend them on the box that fills first.",
+    "goalText": "Survive 5 waves",
+    "bonusText": "No crashes",
+    "debrief": "Buying a copy of a busy service is scaling out, the most common fix."
+  },
+  "r1-14": {
+    "title": "Keeping up 3",
+    "brief": "Traffic grows every wave, and 1 more gateway opens along the way. Every answer earns a credit; spend them on the box that fills first.",
+    "goalText": "Survive 5 waves",
+    "bonusText": "No crashes",
+    "debrief": "Buying a copy of a busy service is scaling out, the most common fix."
+  },
+  "r1-15": {
+    "title": "Keeping up 4",
+    "brief": "Traffic grows every wave, and 1 more gateway opens along the way. Every answer earns a credit; spend them on the box that fills first.",
+    "goalText": "Survive 5 waves",
+    "bonusText": "No crashes",
+    "debrief": "Buying a copy of a busy service is scaling out, the most common fix."
+  },
+  "r1-16": {
+    "title": "Keeping up 5",
+    "brief": "Traffic grows every wave, and 1 more gateway opens along the way. Every answer earns a credit; spend them on the box that fills first.",
+    "goalText": "Survive 5 waves",
+    "bonusText": "No crashes",
+    "debrief": "Buying a copy of a busy service is scaling out, the most common fix."
+  },
+  "r1-17": {
+    "title": "Keeping up 6",
+    "brief": "Traffic grows every wave, and 1 more gateway opens along the way. Every answer earns a credit; spend them on the box that fills first.",
+    "goalText": "Survive 5 waves",
+    "bonusText": "Use at most 6 boxes",
+    "debrief": "Buying a copy of a busy service is scaling out, the most common fix."
+  },
+  "r1-18": {
+    "title": "Keeping up 7",
+    "brief": "Traffic grows every wave, and 2 more gateways open along the way. Every answer earns a credit; spend them on the box that fills first.",
+    "goalText": "Survive 6 waves",
+    "bonusText": "No crashes",
+    "debrief": "Buying a copy of a busy service is scaling out, the most common fix."
+  },
+  "r1-19": {
+    "title": "Keeping up 8",
+    "brief": "Traffic grows every wave, and 2 more gateways open along the way. Every answer earns a credit; spend them on the box that fills first.",
+    "goalText": "Survive 6 waves",
+    "bonusText": "No crashes",
+    "debrief": "Buying a copy of a busy service is scaling out, the most common fix."
+  },
+  "r1-20": {
+    "title": "Keeping up 9",
+    "brief": "Traffic grows every wave, and 2 more gateways open along the way. Every answer earns a credit; spend them on the box that fills first.",
+    "goalText": "Survive 6 waves",
+    "bonusText": "Use at most 7 boxes",
+    "debrief": "Buying a copy of a busy service is scaling out, the most common fix."
   }
 }
