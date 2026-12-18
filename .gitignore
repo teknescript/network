@@ -38,3 +38,6 @@ key.properties
 *.mobileprovision
 service-account*.json
 .firebaserc.local
+
+# Parity JS build
+/build/

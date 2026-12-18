@@ -27,3 +27,19 @@ jobs:
       - name: network_content tests
         working-directory: packages/network_content
         run: dart test
+
+  parity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dart-lang/setup-dart@v1
+        with:
+          sdk: 3.14.3
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: dart pub get
+      - name: Dart/JS parity (goldens replayed in JS)
+        run: |
+          tool/build_parity_js.sh
+          node tool/parity.mjs
