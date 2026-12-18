@@ -1,0 +1,40 @@
+# Dart / Flutter
+.dart_tool/
+.packages
+build/
+*.iml
+.idea/
+.vscode/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec_overrides.yaml
+coverage/
+
+# FVM (keep .fvmrc)
+.fvm/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node / Cloud Functions
+node_modules/
+functions/lib/
+*.log
+
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+google-services.json
+GoogleService-Info.plist
+firebase_options.dart
+*.jks
+*.keystore
+key.properties
+*.p8
+*.p12
+*.pem
+*.mobileprovision
+service-account*.json
+.firebaserc.local
