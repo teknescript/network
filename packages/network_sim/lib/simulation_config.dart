@@ -1,3 +1,5 @@
+import 'dart:convert';
+
 import 'entities.dart';
 import 'incidents.dart';
 import 'upgrades.dart';
@@ -496,6 +498,87 @@ class SimulationConfig {
       quietUntilLinked: json['quietUntilLinked'] as bool?,
     );
   }
+
+  /// Only the rules that differ from the defaults, under the keys
+  /// [SimulationConfig.fromJson] reads, so a level file stays small and
+  /// `fromJson(toJson())` rebuilds the same rules.
+  Map<String, Object?> toJson() {
+    final base = const SimulationConfig()._fields;
+    return {
+      for (final e in _fields.entries)
+        if (jsonEncode(e.value) != jsonEncode(base[e.key])) e.key: e.value,
+    };
+  }
+
+  Map<String, Object?> get _fields => {
+    'baseSpawnInterval': baseSpawnInterval,
+    'spawnIntervalDecay': spawnIntervalDecay,
+    'minSpawnInterval': minSpawnInterval,
+    'lateDecayFromWave': lateDecayFromWave,
+    'lateSpawnIntervalDecay': lateSpawnIntervalDecay,
+    'spawnJitter': spawnJitter,
+    'maxRetries': maxRetries,
+    'retryBackoff': retryBackoff,
+    'retryJitter': retryJitter,
+    'spikeMultiplier': spikeMultiplier,
+    'spikeDuration': spikeDuration,
+    'waveDuration': waveDuration,
+    'spikeLeadTime': spikeLeadTime,
+    'packetSpeed': packetSpeed,
+    'balancerSpeedup': balancerSpeedup,
+    'timeoutBudget': timeoutBudget,
+    'overloadHealthDrain': overloadHealthDrain,
+    'healRate': healRate,
+    'overloadThreshold': overloadThreshold,
+    'healThreshold': healThreshold,
+    'timeoutHealthPenalty': timeoutHealthPenalty,
+    'crashCooldown': crashCooldown,
+    'crashStagger': crashStagger,
+    'firstNewGatewayWave': firstNewGatewayWave,
+    'wavesPerNewGateway': wavesPerNewGateway,
+    'boardLeft': boardLeft,
+    'boardTop': boardTop,
+    'boardRight': boardRight,
+    'boardBottom': boardBottom,
+    'tile': tile,
+    'gatewayWarmup': gatewayWarmup,
+    'gatewayClearance': gatewayClearance,
+    'boostMultiplier': boostMultiplier,
+    'boostDuration': boostDuration,
+    'boostCooldown': boostCooldown,
+    'rebootPerTap': rebootPerTap,
+    'slaBp': slaBp,
+    'errorGrace': errorGrace,
+    'upgradePool': upgradePool?.map((u) => u.name).toList(),
+    'shop': shop?.map((t) => t.name).toList(),
+    'incidents': incidents.map((i) => i.toJson()).toList(),
+    'randomIncidentsFromWave': randomIncidentsFromWave,
+    'randomIncidentEvery': randomIncidentEvery,
+    'hazardsFromWave': hazardsFromWave,
+    'hazardEvery': hazardEvery,
+    'leakDrain': leakDrain,
+    'cveTicks': cveTicks,
+    'repairPercent': repairPercent,
+    'restartTicks': restartTicks,
+    'patchTicks': patchTicks,
+    'tierUpPrices': tierUpPrices,
+    'tierPercent': tierPercent,
+    'emergencyPercent': emergencyPercent,
+    'undoTicks': undoTicks,
+    'linkCapacity': linkCapacity,
+    'startingCredits': startingCredits,
+    'prices': prices,
+    'upkeep': upkeep,
+    'upgradePrice': upgradePrice,
+    'replicaLag': replicaLag,
+    'stalenessPerWrite': stalenessPerWrite,
+    'stalenessDecay': stalenessDecay,
+    'jobTimeoutMultiplier': jobTimeoutMultiplier,
+    'ddosMultiplier': ddosMultiplier,
+    'writeShare': writeShare,
+    'easeBp': easeBp,
+    'quietUntilLinked': quietUntilLinked,
+  };
 
   static const _jsonKeys = {
     'baseSpawnInterval',

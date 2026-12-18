@@ -24,3 +24,6 @@ jobs:
       - name: network_sim tests
         working-directory: packages/network_sim
         run: dart test
+      - name: network_content tests
+        working-directory: packages/network_content
+        run: dart test
