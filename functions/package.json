@@ -6,7 +6,8 @@
   "scripts": {
     "build": "tsc && node scripts/copy-assets.mjs",
     "test": "node --test lib/test/verify.test.js",
-    "test:rules": "node --test lib/test/rules.test.js"
+    "test:rules": "node --test lib/test/rules.test.js",
+    "test:emulator": "node --test --test-concurrency=1 lib/test/rules.test.js lib/test/wallet.test.js"
   },
   "dependencies": {
     "firebase-admin": "14.7.0",

@@ -71,6 +71,6 @@ jobs:
       - name: verify tests (no emulator)
         working-directory: functions
         run: npm test
-      - name: rules tests (Firestore emulator, demo project)
+      - name: rules + wallet tests (Firestore emulator, demo project)
         working-directory: functions
-        run: npx firebase emulators:exec --only firestore --project demo-network --config ../firebase.json "npm run test:rules"
+        run: npx firebase emulators:exec --only firestore --project demo-network --config ../firebase.json "npm run test:emulator"
