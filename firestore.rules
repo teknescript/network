@@ -1,0 +1,49 @@
+rules_version = '2';
+
+// users/{uid} is one document per player. The player reads only their own and
+// writes only profile, progress and device; wallet, proof and limits are
+// written by Cloud Functions alone, so a client can never grant itself Cycles.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function owner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    function unchanged(after, before, key) {
+      return after.get(key, null) == before.get(key, null);
+    }
+
+    function clientWrite() {
+      let before = resource == null ? {} : resource.data;
+      let after = request.resource.data;
+      let progress = after.get('progress', {});
+      return after.keys().hasOnly(['profile', 'progress', 'device', 'wallet', 'proof', 'limits'])
+        && unchanged(after, before, 'wallet')
+        && unchanged(after, before, 'proof')
+        && unchanged(after, before, 'limits')
+        && after.get('profile', {}).diff(before.get('profile', {}))
+             .affectedKeys().hasOnly(['terminologyMode'])
+        && progress.keys().hasOnly(['chapter', 'level', 'payload', 'schemaVersion', 'updatedAt'])
+        && after.get('device', {}).keys().hasOnly(['platform', 'appVersion', 'lastSeen'])
+        // One string, capped so a runaway client cannot fill the database.
+        && (!('payload' in progress)
+            || (progress.payload is string && progress.payload.size() < 100000));
+    }
+
+    match /users/{uid} {
+      allow read: if owner(uid);
+      allow create, update: if owner(uid) && clientWrite();
+      allow delete: if false;
+
+      match /ledger/{key} {
+        allow read: if owner(uid);
+        allow write: if false;
+      }
+    }
+
+    match /boards/{board}/periods/{period}/scores/{uid} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+  }
+}
