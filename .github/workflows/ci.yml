@@ -43,3 +43,34 @@ jobs:
         run: |
           tool/build_sim_js.sh
           node tool/parity.mjs
+
+  functions:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dart-lang/setup-dart@v1
+        with:
+          sdk: 3.14.3
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: functions/package-lock.json
+      # firebase-tools 16 needs Java 25 for the emulators.
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 25
+      - run: dart pub get
+      - run: tool/build_sim_js.sh
+      - name: Build functions
+        working-directory: functions
+        run: |
+          npm ci
+          npm run build
+      - name: verify tests (no emulator)
+        working-directory: functions
+        run: npm test
+      - name: rules tests (Firestore emulator, demo project)
+        working-directory: functions
+        run: npx firebase emulators:exec --only firestore --project demo-network --config ../firebase.json "npm run test:rules"
