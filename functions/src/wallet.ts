@@ -84,5 +84,8 @@ export function spend(
   s: { id: string; amount: number; type: string },
   now: Date,
 ) {
+  if (!Number.isSafeInteger(s.amount) || s.amount <= 0 || !/^[A-Za-z0-9_-]{1,64}$/.test(s.id)) {
+    throw new Error('bad spend');
+  }
   return apply(db, uid, [{ key: `spend:${s.id}`, type: s.type, amount: -s.amount, sourceId: s.id }], { now });
 }
