@@ -13,10 +13,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: dart-lang/setup-dart@v1
+      - uses: subosito/flutter-action@v2
         with:
-          sdk: 3.14.3
-      - run: dart pub get
+          flutter-version: 3.50.3
+          channel: stable
+      - run: flutter pub get
       - run: dart format --output=none --set-exit-if-changed .
       - run: dart analyze --fatal-infos
       - name: dart:math guard (sqrt only)
@@ -28,17 +29,35 @@ jobs:
         working-directory: packages/network_content
         run: dart test
 
+  app:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.3
+          channel: stable
+      - run: flutter pub get
+      - run: dart format --output=none --set-exit-if-changed app
+      - name: analyze
+        working-directory: app
+        run: flutter analyze --fatal-infos
+      - name: test
+        working-directory: app
+        run: flutter test
+
   parity:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: dart-lang/setup-dart@v1
+      - uses: subosito/flutter-action@v2
         with:
-          sdk: 3.14.3
+          flutter-version: 3.50.3
+          channel: stable
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: dart pub get
+      - run: flutter pub get
       - name: Dart/JS parity (goldens replayed in JS)
         run: |
           tool/build_sim_js.sh
@@ -48,9 +67,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: dart-lang/setup-dart@v1
+      - uses: subosito/flutter-action@v2
         with:
-          sdk: 3.14.3
+          flutter-version: 3.50.3
+          channel: stable
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -61,7 +81,7 @@ jobs:
         with:
           distribution: temurin
           java-version: 25
-      - run: dart pub get
+      - run: flutter pub get
       - run: tool/build_sim_js.sh
       - name: Build functions
         working-directory: functions

@@ -8,5 +8,6 @@ environment:
 workspace:
   - packages/network_sim
   - packages/network_content
+  - app
 dev_dependencies:
   lints: ^6.1.0
