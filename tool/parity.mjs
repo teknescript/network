@@ -1,11 +1,11 @@
 // Replays every golden in JS and compares to the Dart-made verdicts.
-// Run: tool/build_parity_js.sh && node tool/parity.mjs
+// Run: tool/build_sim_js.sh && node tool/parity.mjs
 import { readFileSync, readdirSync } from 'node:fs';
 import { gunzipSync } from 'node:zlib';
 import vm from 'node:vm';
 
 const root = new URL('../packages/network_content/', import.meta.url).pathname;
-vm.runInThisContext(readFileSync(new URL('../build/parity.js', import.meta.url), 'utf8'));
+vm.runInThisContext(readFileSync(new URL('../build/sim.js', import.meta.url), 'utf8'));
 const levels = {};
 for (const f of readdirSync(root + 'levels').filter((f) => /^region_\d+\.json$/.test(f)))
   for (const l of JSON.parse(readFileSync(root + 'levels/' + f)).levels) levels[l.id] = l;
@@ -16,7 +16,7 @@ for (const f of readdirSync(root + 'goldens').sort()) {
     n++;
     let got;
     try {
-      got = globalThis.replayGolden(JSON.stringify(levels[r.levelId]), JSON.stringify(r.log), r.endTick);
+      got = globalThis.verifyLevel(JSON.stringify(levels[r.levelId]), JSON.stringify(r.log), r.endTick);
     } catch (e) {
       got = 'threw ' + e;
     }

@@ -34,6 +34,10 @@ void main() {
     for (var r = 1; r <= 5; r++) ...levelsOf('levels/region_$r.json'),
   ];
 
+  test('the manifest pins contentVersion 1', () {
+    expect(json('levels/manifest.json')['contentVersion'], 1);
+  });
+
   test('5 launch files, 100 levels, as the manifest says', () {
     expect(files.length, 5);
     expect(manifest.length, 5);

@@ -271,6 +271,9 @@ void main(List<String> args) {
 }
 
 Map<String, Object?> _manifest(List<List<String>> ids) => {
+  // Kept from the manifest on disk; bump it by hand when levels change.
+  'contentVersion':
+      (readJson('levels/manifest.json') as Map)['contentVersion'] ?? 1,
   'regions': [
     for (var r = 0; r < 5; r++)
       {'region': r + 1, 'name': names[r], 'levels': ids[r]},

@@ -41,5 +41,5 @@ jobs:
       - run: dart pub get
       - name: Dart/JS parity (goldens replayed in JS)
         run: |
-          tool/build_parity_js.sh
+          tool/build_sim_js.sh
           node tool/parity.mjs
